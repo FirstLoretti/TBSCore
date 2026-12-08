@@ -1,3 +1,5 @@
+![CI](https://github.com)
+
 # TBSCore — Turn-Based Strategy Game Backend Engine
 
 Headless backend engine for a turn-based grand strategy game (inspired by *Total War*), built with **.NET 10**, **Clean Architecture**, **Domain-Driven Design (DDD)**, and **CQRS**.
