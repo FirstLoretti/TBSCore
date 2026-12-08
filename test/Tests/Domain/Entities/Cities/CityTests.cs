@@ -2,10 +2,10 @@ using System.Diagnostics.CodeAnalysis;
 
 using FluentAssertions;
 
-using RTSCore.Domain.Configurations.Armies;
-using RTSCore.Domain.Configurations.Cities;
-using RTSCore.Domain.Entities.Cities;
-using RTSCore.Domain.Errors;
+using TBSCore.Domain.Configurations.Armies;
+using TBSCore.Domain.Configurations.Cities;
+using TBSCore.Domain.Entities.Cities;
+using TBSCore.Domain.Errors;
 
 namespace Tests.Domain.Entities.Cities;
 

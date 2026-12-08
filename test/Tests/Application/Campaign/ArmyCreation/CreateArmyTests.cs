@@ -4,8 +4,8 @@ using FluentAssertions;
 
 using NSubstitute;
 
-using RTSCore.Application.Campaign.ArmyCreation;
-using RTSCore.Application.Repositories;
+using TBSCore.Application.Campaign.ArmyCreation;
+using TBSCore.Application.Repositories;
 
 namespace Tests.Application.Campaign.ArmyCreation;
 

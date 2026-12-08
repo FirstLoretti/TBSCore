@@ -1,0 +1,11 @@
+namespace TBSCore.Domain.Entities.Cities;
+
+public enum BuildingType
+{
+    ReqruitBarrack,
+    MilitiaBarrack,
+    Market,
+    BigMarket,
+    CultivatedField,
+    CultivatedFieldComplex
+}

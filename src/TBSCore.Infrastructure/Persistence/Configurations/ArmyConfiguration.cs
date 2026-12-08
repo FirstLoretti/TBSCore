@@ -1,0 +1,37 @@
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Metadata.Builders;
+
+using TBSCore.Domain.Entities.Armies;
+using TBSCore.Domain.Entities.Campaigns;
+
+namespace TBSCore.Infrastructure.Persistence.Configurations;
+
+public sealed class ArmyConfiguration : IEntityTypeConfiguration<Army>
+{
+    public void Configure(EntityTypeBuilder<Army> builder)
+    {
+        builder.Property(a => a.CampaignId).HasConversion(
+            id => id.Value,
+            dbValue => new CampaignId(dbValue)
+        );
+
+        builder.Property(a => a.Id).HasConversion(
+            id => id.Value,
+            dbValue => new ArmyId(dbValue)
+        );
+
+        builder.Property(a => a.GeneralId).HasConversion(
+            id => id.Value,
+            dbValue => new UnitId(dbValue)
+        );
+
+        builder.HasIndex(a => new { a.CampaignId, a.Faction });
+
+        builder.ComplexProperty(a => a.Coordinates);
+
+        builder.HasMany(a => a.Units)
+            .WithOne()
+            .HasForeignKey(u => u.ArmyId)
+            .OnDelete(DeleteBehavior.Cascade);
+    }
+}

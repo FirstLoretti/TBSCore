@@ -31,10 +31,10 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\RTSCore.Infrastructure\RTSCore.Infrastructure.csproj" />
-    <ProjectReference Include="..\..\src\RTSCore.Domain\RTSCore.Domain.csproj" />
-    <ProjectReference Include="..\..\src\RTSCore.Application\RTSCore.Application.csproj" />
-    <ProjectReference Include="..\..\src\RTSCore.WebApi\RTSCore.WebApi.csproj" />
+    <ProjectReference Include="..\..\src\TBSCore.Infrastructure\TBSCore.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\TBSCore.Domain\TBSCore.Domain.csproj" />
+    <ProjectReference Include="..\..\src\TBSCore.Application\TBSCore.Application.csproj" />
+    <ProjectReference Include="..\..\src\TBSCore.WebApi\TBSCore.WebApi.csproj" />
   </ItemGroup>
 
 </Project>

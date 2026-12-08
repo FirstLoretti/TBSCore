@@ -1,0 +1,7 @@
+namespace TBSCore.Domain.Entities.Armies;
+
+public readonly record struct ArmyId(Guid Value)
+{
+    public static ArmyId New() => new(Guid.NewGuid());
+    public static ArmyId Empty => default;
+}

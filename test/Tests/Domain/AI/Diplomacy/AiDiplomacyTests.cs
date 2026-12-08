@@ -1,9 +1,9 @@
 using FluentAssertions;
 
-using RTSCore.Domain;
-using RTSCore.Domain.AI.Diplomacy;
-using RTSCore.Domain.Entities.Campaigns;
-using RTSCore.Domain.Entities.Diplomacy;
+using TBSCore.Domain;
+using TBSCore.Domain.AI.Diplomacy;
+using TBSCore.Domain.Entities.Campaigns;
+using TBSCore.Domain.Entities.Diplomacy;
 
 namespace Tests.Domain.AI.Diplomacy;
 

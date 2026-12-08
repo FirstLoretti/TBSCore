@@ -5,10 +5,10 @@ using FluentAssertions;
 
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Domain.Entities.Armies;
-using RTSCore.Domain.Entities.Cities;
-using RTSCore.Infrastructure.Persistence;
-using RTSCore.WebApi.Controllers.Armies;
+using TBSCore.Domain.Entities.Armies;
+using TBSCore.Domain.Entities.Cities;
+using TBSCore.Infrastructure.Persistence;
+using TBSCore.WebApi.Controllers.Armies;
 
 using static Tests.TestData;
 

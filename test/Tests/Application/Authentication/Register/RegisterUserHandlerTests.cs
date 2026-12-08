@@ -2,12 +2,12 @@ using FluentAssertions;
 
 using NSubstitute;
 
-using RTSCore.Application.Authentication;
-using RTSCore.Application.Authentication.Register;
-using RTSCore.Application.Common;
-using RTSCore.Application.Repositories;
-using RTSCore.Domain.Errors;
-using RTSCore.Infrastructure.Authentication;
+using TBSCore.Application.Authentication;
+using TBSCore.Application.Authentication.Register;
+using TBSCore.Application.Common;
+using TBSCore.Application.Repositories;
+using TBSCore.Domain.Errors;
+using TBSCore.Infrastructure.Authentication;
 
 namespace Tests.Application.Authentication.Register;
 

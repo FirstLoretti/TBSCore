@@ -3,14 +3,9 @@ using System.Net.Http.Json;
 
 using FluentAssertions;
 
-using Microsoft.Extensions.DependencyInjection;
-
-using RTSCore.Domain;
-using RTSCore.Domain.AI;
-using RTSCore.Domain.AI.Personality;
-using RTSCore.Domain.Entities.Campaigns;
-using RTSCore.Infrastructure.Persistence;
-using RTSCore.WebApi.Controllers.Lifecycle;
+using TBSCore.Domain;
+using TBSCore.Domain.Entities.Campaigns;
+using TBSCore.WebApi.Controllers.Lifecycle;
 
 namespace Tests.WebApi;
 

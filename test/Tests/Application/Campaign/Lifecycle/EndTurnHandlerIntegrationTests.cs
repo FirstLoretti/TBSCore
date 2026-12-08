@@ -7,13 +7,13 @@ using MediatR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Application.Campaign.Lifecycle;
-using RTSCore.Domain;
-using RTSCore.Domain.AI;
-using RTSCore.Domain.AI.Personality;
-using RTSCore.Domain.Entities.Campaigns;
-using RTSCore.Domain.Entities.Cities;
-using RTSCore.Infrastructure.Persistence;
+using TBSCore.Application.Campaign.Lifecycle;
+using TBSCore.Domain;
+using TBSCore.Domain.AI;
+using TBSCore.Domain.AI.Personality;
+using TBSCore.Domain.Entities.Campaigns;
+using TBSCore.Domain.Entities.Cities;
+using TBSCore.Infrastructure.Persistence;
 
 using static Tests.TestData;
 
@@ -36,7 +36,7 @@ public sealed class EndTurnHandlerIntegrationTests(TestFixture testFixture) : IA
         playerCity.ConstructInstantly(CreateBuildingTemplate() with { Effects = [new(BuildingEffectType.GoldIncome, 1f)] });
         var unitId = playerArmy.RecruitUnit(CreateUnitTemplate(maxHealth: 1) with { TurnsToRecruit = 1 }).Value;
         var relation = CreateDiplomacyRelation(playerFaction.CampaignId, FactionType.England, FactionType.France, standing: 0);
-        var campaign = new RTSCore.Domain.Entities.Campaigns.Campaign(
+        var campaign = new TBSCore.Domain.Entities.Campaigns.Campaign(
             playerFaction.CampaignId,
             [playerFaction.Type, aiFaction.Type],
             [playerFaction.Type]

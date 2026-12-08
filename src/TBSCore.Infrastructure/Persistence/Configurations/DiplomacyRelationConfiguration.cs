@@ -1,0 +1,25 @@
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Metadata.Builders;
+
+using TBSCore.Domain.Entities.Campaigns;
+using TBSCore.Domain.Entities.Diplomacy;
+
+namespace TBSCore.Infrastructure.Persistence.Configurations;
+
+public sealed class DiplomacyRelationConfiguration() : IEntityTypeConfiguration<DiplomacyRelation>
+{
+    public void Configure(EntityTypeBuilder<DiplomacyRelation> builder)
+    {
+        builder.Property(c => c.CampaignId).HasConversion(
+            id => id.Value,
+            dbValue => new CampaignId(dbValue)
+        );
+
+        builder.Property(c => c.Id).HasConversion(
+            id => id.Value,
+            dbValue => new DiplomacyRelationId(dbValue)
+        );
+
+        builder.HasIndex(r => new { r.CampaignId, r.FactionA, r.FactionB }).IsUnique();
+    }
+}

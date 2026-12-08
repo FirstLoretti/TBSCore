@@ -4,9 +4,9 @@ using FluentAssertions;
 
 using NSubstitute;
 
-using RTSCore.Application.Campaign.DisbandUnit;
-using RTSCore.Application.Repositories;
-using RTSCore.Domain.Errors;
+using TBSCore.Application.Campaign.DisbandUnit;
+using TBSCore.Application.Repositories;
+using TBSCore.Domain.Errors;
 
 namespace Tests.Application.Campaign.DisbandUnit;
 

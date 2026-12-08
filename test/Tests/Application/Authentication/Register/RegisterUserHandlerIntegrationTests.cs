@@ -5,8 +5,8 @@ using MediatR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Application.Authentication.Register;
-using RTSCore.Infrastructure.Persistence;
+using TBSCore.Application.Authentication.Register;
+using TBSCore.Infrastructure.Persistence;
 
 namespace Tests.Application.Authentication.Register;
 

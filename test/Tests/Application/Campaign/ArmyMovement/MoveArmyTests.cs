@@ -4,10 +4,10 @@ using FluentAssertions;
 
 using NSubstitute;
 
-using RTSCore.Application.Campaign.ArmyMovement;
-using RTSCore.Application.Repositories;
-using RTSCore.Domain.Entities.Armies;
-using RTSCore.Domain.Errors;
+using TBSCore.Application.Campaign.ArmyMovement;
+using TBSCore.Application.Repositories;
+using TBSCore.Domain.Entities.Armies;
+using TBSCore.Domain.Errors;
 
 namespace Tests.Application.Campaign.ArmyMovement;
 

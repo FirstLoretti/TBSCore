@@ -5,9 +5,9 @@ using MediatR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Application.Campaign.ArmyCreation;
-using RTSCore.Domain.Entities.Armies;
-using RTSCore.Infrastructure.Persistence;
+using TBSCore.Application.Campaign.ArmyCreation;
+using TBSCore.Domain.Entities.Armies;
+using TBSCore.Infrastructure.Persistence;
 
 namespace Tests.Application.Campaign.ArmyCreation;
 

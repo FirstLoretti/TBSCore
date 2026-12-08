@@ -5,11 +5,11 @@ using FluentAssertions;
 
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Application.Authentication;
-using RTSCore.Application.Common;
-using RTSCore.Domain.Entities.Users;
-using RTSCore.Infrastructure.Persistence;
-using RTSCore.WebApi.Controllers.Authentication;
+using TBSCore.Application.Authentication;
+using TBSCore.Application.Common;
+using TBSCore.Domain.Entities.Users;
+using TBSCore.Infrastructure.Persistence;
+using TBSCore.WebApi.Controllers.Authentication;
 
 namespace Tests.WebApi;
 

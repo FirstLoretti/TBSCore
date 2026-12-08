@@ -1,24 +1,24 @@
 using System.Collections.Frozen;
 using System.Numerics;
 
-using RTSCore.Domain;
-using RTSCore.Domain.AI.Construction;
-using RTSCore.Domain.AI.Diplomacy;
-using RTSCore.Domain.AI.Personality;
-using RTSCore.Domain.AI.Recruitment;
-using RTSCore.Domain.Configurations;
-using RTSCore.Domain.Configurations.Armies;
-using RTSCore.Domain.Configurations.Armies.Combat;
-using RTSCore.Domain.Configurations.Cities;
-using RTSCore.Domain.Configurations.Diplomacy;
-using RTSCore.Domain.Configurations.Factions;
-using RTSCore.Domain.Configurations.World;
-using RTSCore.Domain.Entities.Armies;
-using RTSCore.Domain.Entities.Campaigns;
-using RTSCore.Domain.Entities.Cities;
-using RTSCore.Domain.Entities.Diplomacy;
-using RTSCore.Domain.Entities.Factions;
-using RTSCore.Domain.Entities.Users;
+using TBSCore.Domain;
+using TBSCore.Domain.AI.Construction;
+using TBSCore.Domain.AI.Diplomacy;
+using TBSCore.Domain.AI.Personality;
+using TBSCore.Domain.AI.Recruitment;
+using TBSCore.Domain.Configurations;
+using TBSCore.Domain.Configurations.Armies;
+using TBSCore.Domain.Configurations.Armies.Combat;
+using TBSCore.Domain.Configurations.Cities;
+using TBSCore.Domain.Configurations.Diplomacy;
+using TBSCore.Domain.Configurations.Factions;
+using TBSCore.Domain.Configurations.World;
+using TBSCore.Domain.Entities.Armies;
+using TBSCore.Domain.Entities.Campaigns;
+using TBSCore.Domain.Entities.Cities;
+using TBSCore.Domain.Entities.Diplomacy;
+using TBSCore.Domain.Entities.Factions;
+using TBSCore.Domain.Entities.Users;
 
 namespace Tests;
 

@@ -5,9 +5,9 @@ using FluentAssertions;
 
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Domain;
-using RTSCore.Infrastructure.Persistence;
-using RTSCore.WebApi.Controllers.AutoBattle;
+using TBSCore.Domain;
+using TBSCore.Infrastructure.Persistence;
+using TBSCore.WebApi.Controllers.AutoBattle;
 
 namespace Tests.WebApi;
 

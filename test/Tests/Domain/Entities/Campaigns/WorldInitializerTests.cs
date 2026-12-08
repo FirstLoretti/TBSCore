@@ -1,7 +1,7 @@
 using FluentAssertions;
 
-using RTSCore.Domain;
-using RTSCore.Domain.Entities.Campaigns;
+using TBSCore.Domain;
+using TBSCore.Domain.Entities.Campaigns;
 
 namespace Tests.Domain.Entities.Campaigns;
 

@@ -4,10 +4,10 @@ using MediatR;
 
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Application.Campaign.Diplomacy.GetInboxOffers;
-using RTSCore.Domain;
-using RTSCore.Domain.Entities.Diplomacy;
-using RTSCore.Infrastructure.Persistence;
+using TBSCore.Application.Campaign.Diplomacy.GetInboxOffers;
+using TBSCore.Domain;
+using TBSCore.Domain.Entities.Diplomacy;
+using TBSCore.Infrastructure.Persistence;
 
 namespace Tests.Application.Campaign.GetInboxOffers;
 

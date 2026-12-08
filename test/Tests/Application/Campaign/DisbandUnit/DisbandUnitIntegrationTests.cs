@@ -5,8 +5,8 @@ using MediatR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Application.Campaign.DisbandUnit;
-using RTSCore.Infrastructure.Persistence;
+using TBSCore.Application.Campaign.DisbandUnit;
+using TBSCore.Infrastructure.Persistence;
 
 namespace Tests.Application.Campaign.DisbandUnit;
 

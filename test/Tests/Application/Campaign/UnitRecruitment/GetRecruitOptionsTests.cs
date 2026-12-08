@@ -4,8 +4,8 @@ using FluentAssertions;
 
 using NSubstitute;
 
-using RTSCore.Application.Campaign.UnitRecruitment.RecruitmentOptions;
-using RTSCore.Application.Repositories;
+using TBSCore.Application.Campaign.UnitRecruitment.RecruitmentOptions;
+using TBSCore.Application.Repositories;
 
 namespace Tests.Application.Campaign.UnitRecruitment;
 

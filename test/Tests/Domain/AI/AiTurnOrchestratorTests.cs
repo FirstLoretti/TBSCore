@@ -2,15 +2,15 @@ using System.Numerics;
 
 using FluentAssertions;
 
-using RTSCore.Domain;
-using RTSCore.Domain.AI;
-using RTSCore.Domain.AI.Construction;
-using RTSCore.Domain.AI.Personality;
-using RTSCore.Domain.AI.Recruitment;
-using RTSCore.Domain.Entities.Armies;
-using RTSCore.Domain.Entities.Campaigns;
-using RTSCore.Domain.Entities.Cities;
-using RTSCore.Domain.Entities.Diplomacy;
+using TBSCore.Domain;
+using TBSCore.Domain.AI;
+using TBSCore.Domain.AI.Construction;
+using TBSCore.Domain.AI.Personality;
+using TBSCore.Domain.AI.Recruitment;
+using TBSCore.Domain.Entities.Armies;
+using TBSCore.Domain.Entities.Campaigns;
+using TBSCore.Domain.Entities.Cities;
+using TBSCore.Domain.Entities.Diplomacy;
 
 using static Tests.TestData;
 

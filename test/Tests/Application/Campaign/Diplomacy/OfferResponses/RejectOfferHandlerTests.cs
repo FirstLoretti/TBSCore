@@ -4,9 +4,9 @@ using FluentAssertions;
 
 using NSubstitute;
 
-using RTSCore.Application.Campaign.Diplomacy.OfferResponses;
-using RTSCore.Application.Repositories;
-using RTSCore.Domain.Entities.Diplomacy;
+using TBSCore.Application.Campaign.Diplomacy.OfferResponses;
+using TBSCore.Application.Repositories;
+using TBSCore.Domain.Entities.Diplomacy;
 
 namespace Tests.Application.Campaign.Diplomacy.OfferResponses;
 

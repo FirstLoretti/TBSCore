@@ -1,9 +1,9 @@
 using FluentAssertions;
 
-using RTSCore.Domain.AI.Construction;
-using RTSCore.Domain.AI.Personality;
-using RTSCore.Domain.Configurations.Cities;
-using RTSCore.Domain.Entities.Cities;
+using TBSCore.Domain.AI.Construction;
+using TBSCore.Domain.AI.Personality;
+using TBSCore.Domain.Configurations.Cities;
+using TBSCore.Domain.Entities.Cities;
 
 using static Tests.TestData;
 

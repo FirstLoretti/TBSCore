@@ -1,7 +1,7 @@
 using FluentAssertions;
 
-using RTSCore.Domain.Entities.Diplomacy;
-using RTSCore.Domain.Errors;
+using TBSCore.Domain.Entities.Diplomacy;
+using TBSCore.Domain.Errors;
 
 using static Tests.TestData;
 

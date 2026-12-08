@@ -7,8 +7,8 @@ using MediatR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Application.Campaign.ArmyMovement;
-using RTSCore.Infrastructure.Persistence;
+using TBSCore.Application.Campaign.ArmyMovement;
+using TBSCore.Infrastructure.Persistence;
 
 namespace Tests.Application.Campaign.ArmyMovement;
 

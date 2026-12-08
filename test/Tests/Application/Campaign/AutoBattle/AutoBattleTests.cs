@@ -4,10 +4,10 @@ using FluentAssertions;
 
 using NSubstitute;
 
-using RTSCore.Application.Campaign.AutoBattle;
-using RTSCore.Application.Repositories;
-using RTSCore.Domain.Entities.Armies;
-using RTSCore.Domain.Entities.Armies.Combat;
+using TBSCore.Application.Campaign.AutoBattle;
+using TBSCore.Application.Repositories;
+using TBSCore.Domain.Entities.Armies;
+using TBSCore.Domain.Entities.Armies.Combat;
 
 namespace Tests.Application.Campaign.AutoBattle;
 

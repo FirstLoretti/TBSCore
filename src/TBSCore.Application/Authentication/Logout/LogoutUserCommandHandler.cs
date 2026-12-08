@@ -1,0 +1,11 @@
+using MediatR;
+
+using TBSCore.Application.Repositories;
+
+namespace TBSCore.Application.Authentication.Logout;
+
+public sealed class LogoutUserCommandHandler(IRefreshTokenRepository repository) : IRequestHandler<LogoutUserCommand>
+{
+    public async Task Handle(LogoutUserCommand request, CancellationToken ct) =>
+        await repository.RemoveTokensAsync(request.UserId, ct);
+}

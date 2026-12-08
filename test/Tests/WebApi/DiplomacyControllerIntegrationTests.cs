@@ -5,9 +5,9 @@ using FluentAssertions;
 
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Domain.Entities.Campaigns;
-using RTSCore.Infrastructure.Persistence;
-using RTSCore.WebApi.Controllers.Diplomacy;
+using TBSCore.Domain.Entities.Campaigns;
+using TBSCore.Infrastructure.Persistence;
+using TBSCore.WebApi.Controllers.Diplomacy;
 
 using static Tests.TestData;
 

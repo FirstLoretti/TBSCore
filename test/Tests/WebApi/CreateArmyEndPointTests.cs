@@ -6,9 +6,9 @@ using FluentAssertions;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Domain.Entities.Armies;
-using RTSCore.Infrastructure.Persistence;
-using RTSCore.WebApi.Controllers.Armies;
+using TBSCore.Domain.Entities.Armies;
+using TBSCore.Infrastructure.Persistence;
+using TBSCore.WebApi.Controllers.Armies;
 
 namespace Tests.WebApi;
 

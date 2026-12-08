@@ -11,10 +11,10 @@ using Npgsql;
 
 using Respawn;
 
-using RTSCore.Application;
-using RTSCore.Application.Authentication;
-using RTSCore.Domain.Entities.Users;
-using RTSCore.Infrastructure.Persistence;
+using TBSCore.Application;
+using TBSCore.Application.Authentication;
+using TBSCore.Domain.Entities.Users;
+using TBSCore.Infrastructure.Persistence;
 
 using Testcontainers.PostgreSql;
 

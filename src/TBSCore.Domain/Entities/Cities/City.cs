@@ -1,0 +1,175 @@
+using System.Collections.Immutable;
+using System.Numerics;
+
+using TBSCore.Domain.Common;
+using TBSCore.Domain.Configurations.Armies;
+using TBSCore.Domain.Configurations.Cities;
+using TBSCore.Domain.Entities.Armies;
+using TBSCore.Domain.Entities.Campaigns;
+using TBSCore.Domain.Errors;
+
+namespace TBSCore.Domain.Entities.Cities;
+
+public sealed class City : AggregateRoot
+{
+    public CampaignId CampaignId { get; }
+    public CityId Id { get; }
+    public Vector2 Coordinates { get; }
+
+    public FactionType Faction { get; private set; }
+    public CityType Type { get; private set; }
+    public int Population { get; private set; }
+    public bool InBuildingConstructionProcess { get; private set; }
+
+    private readonly List<Building> _buildings = [];
+    public IReadOnlyList<Building> Buildings => _buildings;
+
+    private City(
+        CampaignId campaignId,
+        CityId cityId,
+        CityTemplate template,
+        FactionType faction,
+        Vector2 coordinates
+    )
+    {
+        CampaignId = campaignId;
+        Id = cityId;
+        Type = template.Type;
+        Faction = faction;
+        Population = template.StartingPopulation;
+        Coordinates = coordinates;
+    }
+
+    private City() { }
+
+    internal static City Create(
+        CampaignId campaignId,
+        CityTemplate template,
+        FactionType faction,
+        Vector2 coordinates
+    ) => new(campaignId, CityId.New(), template, faction, coordinates);
+
+    public Result CanRecruit(UnitTemplate unit) =>
+        !IsConstructed(unit.RequiredBuilding)
+            ? (Result)GameErrors.CantRecruitBuildingNotConstructed
+            : Result.Success();
+
+    public ImmutableArray<ProductionOption<UnitType>> GetRecruitableUnits(
+        IReadOnlyCollection<UnitTemplate> unitTemplates
+    ) => [.. unitTemplates
+            .Where(u => IsConstructed(u.RequiredBuilding))
+            .Select(u => new ProductionOption<UnitType>(
+                u.DisplayName,
+                u.Type,
+                u.Cost,
+                u.TurnsToRecruit,
+                u.ProductionCategory,
+                u.AiUtility))];
+
+    public ImmutableArray<ProductionOption<BuildingType>> GetConstructableBuildings(
+        IReadOnlyCollection<BuildingTemplate> buildingTemplates
+    ) => [.. buildingTemplates
+            .Where(b => CanConstruct(b).IsSuccess)
+            .Select(b => new ProductionOption<BuildingType>(
+                b.DisplayName,
+                b.Type,
+                b.Cost,
+                b.TurnsToConstruct,
+                b.ProductionCategory,
+                b.AiUtility))];
+
+    public Army CreateArmy(UnitTemplate general) => Army.Create(CampaignId, Faction, Coordinates, general);
+
+    public void TurnEnd(BuildingCatalog catalog, CityConfiguration configuration)
+    {
+        var growthEffects = 0f;
+        var buildingsIncome = 0f;
+
+        foreach (var building in _buildings)
+        {
+            if (!building.IsConstructed)
+            {
+                building.AdvanceConstruction();
+
+                if (!building.IsConstructed) continue;
+                else InBuildingConstructionProcess = false;
+            }
+
+            var template = catalog.GetTemplate(building.Type);
+
+            foreach (var effect in template.Effects)
+            {
+                if (effect.Type == BuildingEffectType.PopulationGrowth)
+                    growthEffects += effect.Value;
+
+                if (effect.Type == BuildingEffectType.GoldIncome)
+                    buildingsIncome += effect.Value;
+            }
+        }
+
+        var populationGrowth = (int)(Population * growthEffects);
+        Population = int.Max(0, Population + populationGrowth);
+
+        var taxesIncome = (int)(Population * configuration.TaxPerCitizen);
+
+        AddDomainEvent(new CityTurnEndEvent(CampaignId, Faction, (int)buildingsIncome, taxesIncome));
+    }
+
+    public Result<BuildingId> StartConstruction(BuildingTemplate template)
+    {
+        var result = CanConstruct(template);
+
+        if (result.IsFailure) return result.Error;
+
+        var building = Building.CreateUnderConstruction(CampaignId, template, Faction, Id);
+        _buildings.Add(building);
+        InBuildingConstructionProcess = true;
+
+        return building.Id;
+    }
+
+    public Result<BuildingId> ConstructInstantly(BuildingTemplate template)
+    {
+        var result = CanConstruct(template);
+
+        if (result.IsFailure) return result.Error;
+
+        var building = Building.CreateConstructed(CampaignId, template, Faction, Id);
+        _buildings.Add(building);
+
+        return building.Id;
+    }
+
+    public Result CancelConstruction(BuildingId id)
+    {
+        var building = _buildings.FirstOrDefault(b => b.Id == id);
+        if (building == null) return GameErrors.BuildingNotInTargetCity(id, Id);
+
+        if (building.IsConstructed) return GameErrors.CantCancelAlreadyConstructed;
+
+        _buildings.Remove(building);
+
+        InBuildingConstructionProcess = false;
+
+        AddDomainEvent(new ConstructionCanceledEvent(CampaignId, Faction, building.Cost));
+
+        return Result.Success();
+    }
+
+    internal Result CanConstruct(BuildingTemplate building)
+    {
+        if (InBuildingConstructionProcess) return GameErrors.CantConstructNoSlot;
+
+        if (!building.AllowedCityTypes.Contains(Type)) return GameErrors.CantConstructThisBuildingType;
+
+        if (_buildings.Any(b => b.Type == building.Type)) return GameErrors.CantConstructBuildingDuplicate;
+
+        var hasRequiredBuildings = building.RequiredBuildings.All(IsConstructed);
+
+        return !hasRequiredBuildings
+            ? GameErrors.ChainUnavailableConstructionOption
+            : Result.Success();
+    }
+
+    private bool IsConstructed(BuildingType type) => _buildings.Exists(b => b.Type == type && b.IsConstructed);
+}

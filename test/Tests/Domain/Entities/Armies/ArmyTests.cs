@@ -2,9 +2,9 @@ using System.Numerics;
 
 using FluentAssertions;
 
-using RTSCore.Domain.Entities.Armies;
-using RTSCore.Domain.Entities.Armies.Combat;
-using RTSCore.Domain.Errors;
+using TBSCore.Domain.Entities.Armies;
+using TBSCore.Domain.Entities.Armies.Combat;
+using TBSCore.Domain.Errors;
 
 namespace Tests.Domain.Entities.Armies;
 

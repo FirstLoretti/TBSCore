@@ -5,8 +5,8 @@ using MediatR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Application.Authentication.Logout;
-using RTSCore.Infrastructure.Persistence;
+using TBSCore.Application.Authentication.Logout;
+using TBSCore.Infrastructure.Persistence;
 
 namespace Tests.Application.Authentication.Logout;
 

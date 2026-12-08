@@ -1,0 +1,10 @@
+﻿services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: tbscore-postgres
+    environment:
+      POSTGRES_DB: tbs_core
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"

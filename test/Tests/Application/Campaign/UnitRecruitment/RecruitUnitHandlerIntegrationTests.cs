@@ -7,10 +7,10 @@ using MediatR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Application.Campaign.UnitRecruitment.StartRecruitment;
-using RTSCore.Domain.Entities.Armies;
-using RTSCore.Domain.Entities.Cities;
-using RTSCore.Infrastructure.Persistence;
+using TBSCore.Application.Campaign.UnitRecruitment.StartRecruitment;
+using TBSCore.Domain.Entities.Armies;
+using TBSCore.Domain.Entities.Cities;
+using TBSCore.Infrastructure.Persistence;
 
 using static Tests.TestData;
 

@@ -1,10 +1,10 @@
 using FluentAssertions;
 
-using RTSCore.Domain.AI;
-using RTSCore.Domain.AI.Personality;
-using RTSCore.Domain.AI.Recruitment;
-using RTSCore.Domain.Configurations.Armies;
-using RTSCore.Domain.Entities.Armies;
+using TBSCore.Domain.AI;
+using TBSCore.Domain.AI.Personality;
+using TBSCore.Domain.AI.Recruitment;
+using TBSCore.Domain.Configurations.Armies;
+using TBSCore.Domain.Entities.Armies;
 
 namespace Tests.Domain.AI.Recruitment;
 

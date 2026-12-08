@@ -5,8 +5,8 @@ using MediatR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Application.Campaign.Diplomacy.WarDeclaration;
-using RTSCore.Infrastructure.Persistence;
+using TBSCore.Application.Campaign.Diplomacy.WarDeclaration;
+using TBSCore.Infrastructure.Persistence;
 
 namespace Tests.Application.Campaign.Diplomacy.WarDeclaration;
 

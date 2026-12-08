@@ -1,0 +1,26 @@
+using System.Diagnostics.CodeAnalysis;
+
+using TBSCore.Domain.Errors;
+
+namespace TBSCore.Domain.Common;
+
+public readonly struct Result
+{
+    [MemberNotNullWhen(false, nameof(Error))]
+    public bool IsSuccess { get; }
+
+    [MemberNotNullWhen(true, nameof(Error))]
+    public bool IsFailure => !IsSuccess;
+    public Error? Error { get; }
+
+    private Result(bool isSuccess, Error? error)
+    {
+        IsSuccess = isSuccess;
+        Error = error;
+    }
+
+    public static Result Success() => new(true, null);
+    public static Result Failure(Error error) => new(false, error);
+
+    public static implicit operator Result(Error error) => Failure(error);
+}

@@ -5,10 +5,10 @@ using MediatR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Application.Authentication.Login;
-using RTSCore.Application.Common;
-using RTSCore.Domain.Entities.Users;
-using RTSCore.Infrastructure.Persistence;
+using TBSCore.Application.Authentication.Login;
+using TBSCore.Application.Common;
+using TBSCore.Domain.Entities.Users;
+using TBSCore.Infrastructure.Persistence;
 
 namespace Tests.Application.Authentication.Login;
 

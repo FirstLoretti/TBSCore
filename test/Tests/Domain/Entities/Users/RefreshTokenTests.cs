@@ -1,7 +1,7 @@
 using FluentAssertions;
 
-using RTSCore.Domain.Entities.Users;
-using RTSCore.Domain.Errors;
+using TBSCore.Domain.Entities.Users;
+using TBSCore.Domain.Errors;
 
 using static Tests.TestData;
 

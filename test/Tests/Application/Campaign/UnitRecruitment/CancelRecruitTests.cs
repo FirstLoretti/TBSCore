@@ -4,10 +4,10 @@ using FluentAssertions;
 
 using NSubstitute;
 
-using RTSCore.Application.Campaign.UnitRecruitment.CancelRecruitment;
-using RTSCore.Application.Repositories;
-using RTSCore.Domain.Entities.Armies;
-using RTSCore.Domain.Errors;
+using TBSCore.Application.Campaign.UnitRecruitment.CancelRecruitment;
+using TBSCore.Application.Repositories;
+using TBSCore.Domain.Entities.Armies;
+using TBSCore.Domain.Errors;
 
 namespace Tests.Application.Campaign.UnitRecruitment;
 

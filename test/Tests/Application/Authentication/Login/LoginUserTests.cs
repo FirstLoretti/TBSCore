@@ -4,13 +4,13 @@ using Microsoft.AspNetCore.Identity;
 
 using NSubstitute;
 
-using RTSCore.Application;
-using RTSCore.Application.Authentication;
-using RTSCore.Application.Authentication.Login;
-using RTSCore.Application.Common;
-using RTSCore.Application.Repositories;
-using RTSCore.Domain.Entities.Users;
-using RTSCore.Domain.Errors;
+using TBSCore.Application;
+using TBSCore.Application.Authentication;
+using TBSCore.Application.Authentication.Login;
+using TBSCore.Application.Common;
+using TBSCore.Application.Repositories;
+using TBSCore.Domain.Entities.Users;
+using TBSCore.Domain.Errors;
 
 namespace Tests.Application.Authentication.Login;
 

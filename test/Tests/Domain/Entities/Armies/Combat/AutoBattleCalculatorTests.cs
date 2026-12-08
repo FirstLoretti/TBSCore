@@ -1,9 +1,9 @@
 using FluentAssertions;
 
-using RTSCore.Domain.Configurations.Armies;
-using RTSCore.Domain.Configurations.Armies.Combat;
-using RTSCore.Domain.Entities.Armies;
-using RTSCore.Domain.Entities.Armies.Combat;
+using TBSCore.Domain.Configurations.Armies;
+using TBSCore.Domain.Configurations.Armies.Combat;
+using TBSCore.Domain.Entities.Armies;
+using TBSCore.Domain.Entities.Armies.Combat;
 
 namespace Tests.Domain.Entities.Armies.Combat;
 

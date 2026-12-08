@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TBSCore.Application/TBSCore.Application.csproj" />
+    <Project Path="src/TBSCore.Domain/TBSCore.Domain.csproj" />
+    <Project Path="src/TBSCore.Infrastructure/TBSCore.Infrastructure.csproj" />
+    <Project Path="src/TBSCore.WebApi/TBSCore.WebApi.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/Tests/Tests.csproj" />
+  </Folder>
+</Solution>

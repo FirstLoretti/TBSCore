@@ -5,11 +5,11 @@ using MediatR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Application.Campaign.Diplomacy.OfferResponses;
-using RTSCore.Domain;
-using RTSCore.Domain.Entities.Campaigns;
-using RTSCore.Domain.Entities.Diplomacy;
-using RTSCore.Infrastructure.Persistence;
+using TBSCore.Application.Campaign.Diplomacy.OfferResponses;
+using TBSCore.Domain;
+using TBSCore.Domain.Entities.Campaigns;
+using TBSCore.Domain.Entities.Diplomacy;
+using TBSCore.Infrastructure.Persistence;
 
 using static Tests.TestData;
 

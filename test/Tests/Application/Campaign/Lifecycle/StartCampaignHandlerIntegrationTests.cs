@@ -5,10 +5,10 @@ using MediatR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Application.Campaign.Lifecycle;
-using RTSCore.Domain;
-using RTSCore.Domain.Entities.Campaigns;
-using RTSCore.Infrastructure.Persistence;
+using TBSCore.Application.Campaign.Lifecycle;
+using TBSCore.Domain;
+using TBSCore.Domain.Entities.Campaigns;
+using TBSCore.Infrastructure.Persistence;
 
 namespace Tests.Application.Campaign.Lifecycle;
 

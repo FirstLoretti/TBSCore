@@ -4,9 +4,9 @@ using MediatR;
 
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Application.Campaign.UnitRecruitment.RecruitmentOptions;
-using RTSCore.Domain.Entities.Armies;
-using RTSCore.Infrastructure.Persistence;
+using TBSCore.Application.Campaign.UnitRecruitment.RecruitmentOptions;
+using TBSCore.Domain.Entities.Armies;
+using TBSCore.Infrastructure.Persistence;
 
 namespace Tests.Application.Campaign.UnitRecruitment;
 

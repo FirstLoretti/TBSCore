@@ -4,11 +4,11 @@ using FluentAssertions;
 
 using NSubstitute;
 
-using RTSCore.Application.Campaign.Diplomacy.WarDeclaration;
-using RTSCore.Application.Repositories;
-using RTSCore.Domain;
-using RTSCore.Domain.Entities.Campaigns;
-using RTSCore.Domain.Errors;
+using TBSCore.Application.Campaign.Diplomacy.WarDeclaration;
+using TBSCore.Application.Repositories;
+using TBSCore.Domain;
+using TBSCore.Domain.Entities.Campaigns;
+using TBSCore.Domain.Errors;
 
 namespace Tests.Application.Campaign.Diplomacy.WarDeclaration;
 

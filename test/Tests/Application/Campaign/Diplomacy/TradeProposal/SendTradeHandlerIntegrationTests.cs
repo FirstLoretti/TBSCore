@@ -5,9 +5,9 @@ using MediatR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Application.Campaign.Diplomacy.TradeProposal;
-using RTSCore.Domain.Entities.Diplomacy;
-using RTSCore.Infrastructure.Persistence;
+using TBSCore.Application.Campaign.Diplomacy.TradeProposal;
+using TBSCore.Domain.Entities.Diplomacy;
+using TBSCore.Infrastructure.Persistence;
 
 namespace Tests.Application.Campaign.Diplomacy.TradeProposal;
 

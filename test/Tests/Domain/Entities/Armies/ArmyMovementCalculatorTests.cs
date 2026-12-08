@@ -1,6 +1,6 @@
 using FluentAssertions;
 
-using RTSCore.Domain.Entities.Armies;
+using TBSCore.Domain.Entities.Armies;
 
 namespace Tests.Domain.Entities.Armies;
 

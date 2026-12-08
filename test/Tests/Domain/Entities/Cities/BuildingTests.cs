@@ -1,8 +1,8 @@
 using FluentAssertions;
 
-using RTSCore.Domain;
-using RTSCore.Domain.Entities.Campaigns;
-using RTSCore.Domain.Entities.Cities;
+using TBSCore.Domain;
+using TBSCore.Domain.Entities.Campaigns;
+using TBSCore.Domain.Entities.Cities;
 
 namespace Tests.Domain.Entities.Cities;
 

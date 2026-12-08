@@ -5,9 +5,9 @@ using MediatR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Application.Campaign.AutoBattle;
-using RTSCore.Domain.Entities.Armies.Combat;
-using RTSCore.Infrastructure.Persistence;
+using TBSCore.Application.Campaign.AutoBattle;
+using TBSCore.Domain.Entities.Armies.Combat;
+using TBSCore.Infrastructure.Persistence;
 
 namespace Tests.Application.Campaign.AutoBattle;
 

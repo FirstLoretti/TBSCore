@@ -7,11 +7,11 @@ using MediatR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
-using RTSCore.Application.Campaign.UnitRecruitment.CancelRecruitment;
-using RTSCore.Domain.Entities.Armies;
-using RTSCore.Domain.Entities.Campaigns;
-using RTSCore.Domain.Entities.Factions;
-using RTSCore.Infrastructure.Persistence;
+using TBSCore.Application.Campaign.UnitRecruitment.CancelRecruitment;
+using TBSCore.Domain.Entities.Armies;
+using TBSCore.Domain.Entities.Campaigns;
+using TBSCore.Domain.Entities.Factions;
+using TBSCore.Infrastructure.Persistence;
 
 namespace Tests.Application.Campaign.UnitRecruitment;
 
