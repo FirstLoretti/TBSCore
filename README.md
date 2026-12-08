@@ -1,4 +1,4 @@
-![CI](https://github.com)
+[![CI](https://github.com/FirstLoretti/TBSCore/actions/workflows/ci.yml/badge.svg)](https://github.com/FirstLoretti/TBSCore/actions/workflows/ci.yml)
 
 # TBSCore — Turn-Based Strategy Game Backend Engine
 
@@ -105,7 +105,7 @@ flowchart TB
 3. **Open Scalar API UI:**
    `http://localhost:5273/scalar/v1`
 
-4. **Run All Tests** *(requires Docker for Testcontainer)*:
+4. **Run All Tests** *(requires Docker for Testcontainers)*:
    ```bash
    dotnet test
    ```
