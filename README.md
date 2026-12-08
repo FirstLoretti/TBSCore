@@ -2,7 +2,7 @@
 
 # TBSCore — Turn-Based Strategy Game Backend Engine
 
-Headless backend engine for a turn-based grand strategy game (inspired by *Total War*), built with **.NET 10**, **Clean Architecture**, **Domain-Driven Design (DDD)**, and **CQRS**.
+Backend engine for a turn-based grand strategy game (inspired by *Total War*), built with **.NET 10**, **Clean Architecture**, **Domain-Driven Design (DDD)**, and **CQRS**.
 
 ## Architecture
 
@@ -104,8 +104,3 @@ flowchart TB
 
 3. **Open Scalar API UI:**
    `http://localhost:5273/scalar/v1`
-
-4. **Run All Tests** *(requires Docker for Testcontainers)*:
-   ```bash
-   dotnet test
-   ```
