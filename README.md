@@ -2,7 +2,7 @@
 
 # TBSCore — Turn-Based Strategy Game Backend Engine
 
-Backend engine for a turn-based grand strategy game (inspired by *Total War*), built with **.NET 10**, **Clean Architecture**, **Domain-Driven Design (DDD)**, and **CQRS**.
+Backend engine for a turn-based grand strategy game (inspired by *Total War*), built with **ASP.NET Core (.NET 10)**, **Clean Architecture**, **Domain-Driven Design (DDD)**, and **CQRS**.
 
 ## Architecture
 
@@ -77,7 +77,7 @@ flowchart TB
 - **Synchronous Domain Events:** Aggregates raise domain events (`AggregateRoot`) dispatched via MediatR within the same ACID transaction before `SaveChangesAsync`, ensuring immediate state consistency across aggregates (e.g., economy income and construction refunds).
 - **Fail-Fast Configuration Validation:** Game balance, unit/building catalogs, and AI personality weights are externalized into JSON (`FrozenDictionary` catalogs) and strictly validated at startup (`required` + `UnmappedMemberHandling.Disallow`), failing fast on any schema mismatch.
 - **Authentication & RFC 7807 Error Handling:** JWT Bearer authentication with **Refresh Token Rotation** and token reuse detection; Result Pattern mapped cleanly to RFC 7807 `ProblemDetails` alongside structured **Serilog** logging with sensitive data redaction.
-- **97% Line / 91.1% Branch Test Coverage (199 Tests):** Pragmatic test pyramid powered by the **Object Mother** pattern (`TestData`) — exhaustive unit tests across the entire domain and application logic, paired with a single happy-path integration/E2E test per handler and API endpoint against a shared **PostgreSQL Testcontainer** (`ICollectionFixture` + `WebApplicationFactory`) reset between tests via **Respawn**.
+- **97% Line / 91.1% Branch Test Coverage (199 Tests):** Pragmatic test pyramid powered by the **Object Mother** pattern (`TestData`) - exhaustive unit tests across the entire domain and application logic, paired with a single happy-path integration/E2E test per handler and API endpoint against a shared **PostgreSQL Testcontainer** (`ICollectionFixture` + `WebApplicationFactory`) reset between tests via **Respawn**.
 
 ![Code Coverage Report](docs/coverage-report.jpg)
 
@@ -97,10 +97,16 @@ flowchart TB
    docker compose up -d
    ```
 
-2. **Run Web API** *(applies EF Core migrations automatically in `Development`)*:
+2. **Run Web API**
    ```bash
    dotnet run --project src/TBSCore.WebApi
    ```
 
 3. **Open Scalar API UI:**
    `http://localhost:5273/scalar/v1`
+
+## Roadmap (v2.0)
+
+- **Resource-Based Authorization:** Introduce `CampaignParticipant` and a MediatR `AuthorizationBehavior` to enforce per-faction ownership in multiplayer sessions without polluting domain entities.
+- **Real-Time Notifications:** Integrate **SignalR** to push turn completion, combat outcomes, and diplomacy offers to connected clients in real time.
+- **Optimistic Concurrency & Campaign Snapshots:** Add PostgreSQL xmin optimistic concurrency tokens across all aggregates and a dedicated read-only snapshot endpoint for full UI state initialization.
